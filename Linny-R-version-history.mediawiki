@@ -1,0 +1,18 @@
+Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
+
+===Version 1.1.7===
+''Released on 13 October 2022''
+
+This version can be installed by changing to the (newly created, empty) Linny-R working directory and then typing <code>npm install --prefix . linny-r</code>. This will install the [https://nodejs.org '''Node.js'''] package <code>linny-r</code> and create a launch script that permits starting Linny-R in the default browser by simply typing <code>linny-r</code> at the command line. 
+
+When launched, the main script <code>server.js</code> checks whether a newer version has been released via '''npm'''. If so, this is signaled in the CLI and also by a GUI dialog in the browser window. Upgrading to the latest version must be done manually after shutting down Linny-R in the browser (further guidance is then provided). 
+
+===Versions 1.1.1 through 1.1.6===
+These versions have been released in rapid succession to find out by trial-and-error how to get installation via [https://www.npmjs.com/package/linny-r '''npm'''] to work properly.
+
+===Version 1.1.0===
+''Released on 14 September 2022''
+
+This is the first version released via [https://www.npmjs.com/package/linny-r '''npm'''].
+It is based on version 1.0.15, the latest version released via the [https://linny-r.org TU Delft Linny-R server].
+Changing to the '''npm''' platform required adaptation of the installation procedure as well as the built-in routines for automatic version-checking and updating.
