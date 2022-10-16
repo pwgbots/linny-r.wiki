@@ -1,5 +1,12 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
+===Version 1.1.10===
+''Released on 16 October 2022''
+
+'''Feature enhancement:''' 
+* The auto-saving feature now stores auto-saved models in the `autosave` sub-directory of the user workspace. Files used to be stored in the local storage of the browser, and this imposed limits on the model size. Now even very large models will be auto-saved while editing.
+Note that a model is stored in a file having a name based on the model and author names as specified in the ''Model properties'' dialog. As long as these properties are unchanged, auto-saving will '''overwrite''' the earlier auto-saved file.  
+
 ===Version 1.1.9===
 ''Released on 14 October 2022''
 
