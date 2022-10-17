@@ -1,16 +1,20 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===🚧 Upcoming: 1.1.11===
+===🚧 Upcoming: 1.1.12===
 ''To be released in the near future''
+
+==✔️ Current: 1.1.11==
+''Released on 17 October 2022''
 
 '''Feature enhancement:'''
 * Server log messages are now prefixed with date and time.
 * Check for updates is repeated every 8 hours.
+* If solver license (if needed) has expired, this is signaled more clearly
 '''Bug fixes:'''
 * DOMException "play() failed ..." at startup is now handled properly.
 * Special symbols that did not display on macOS (notably the start-up and shut-down link multipliers) have been replaced by similar symbols that ''do'' display. 
 
-===✔️ Current: 1.1.10===
+===Version 1.1.10===
 ''Released on 16 October 2022''
 
 '''Feature enhancement:'''
