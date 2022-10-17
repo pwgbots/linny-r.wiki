@@ -3,7 +3,7 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ===🚧 Upcoming: 1.1.11===
 ''To be released in the near future''
 
-'''Feature enhancement:''' 
+'''Feature enhancement:'''
 * Server log messages are now prefixed with date and time.
 * Check for updates is repeated every 8 hours.
 '''Bug fixes:'''
@@ -12,7 +12,7 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ===✔️ Current: 1.1.10===
 ''Released on 16 October 2022''
 
-'''Feature enhancement:''' 
+'''Feature enhancement:'''
 * The auto-saving feature now stores auto-saved models in the `autosave` sub-directory of the user workspace. Files used to be stored in the local storage of the browser, and this imposed limits on the model size. Now even very large models will be auto-saved while editing.
 Note that a model is stored in a file having a name based on the model and author names as specified in the ''Model properties'' dialog. As long as these properties are unchanged, auto-saving will '''overwrite''' the earlier auto-saved file.  
 
