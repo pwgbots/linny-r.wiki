@@ -8,6 +8,7 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 * Check for updates is repeated every 8 hours.
 '''Bug fixes:'''
 * DOMException "play() failed ..." at startup is now handled properly.
+* Special symbols that did not display on macOS (notably the start-up and shut-down link multipliers) have been replaced by similar symbols that ''do'' display. 
 
 ===✔️ Current: 1.1.10===
 ''Released on 16 October 2022''
