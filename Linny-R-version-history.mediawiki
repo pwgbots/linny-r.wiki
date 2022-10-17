@@ -1,6 +1,15 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Version 1.1.10===
+===🚧 Upcoming: 1.1.11===
+''To be released in the near future''
+
+'''Feature enhancement:''' 
+* Server log messages are now prefixed with date and time.
+* Check for updates is repeated every 8 hours.
+'''Bug fixes:'''
+* DOMException "play() failed ..." at startup is now handled properly.
+
+===✔️ Current: 1.1.10===
 ''Released on 16 October 2022''
 
 '''Feature enhancement:''' 
