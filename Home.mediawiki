@@ -1,6 +1,6 @@
 ===Welcome to the Linny-R wiki!===
 
-This wiki will be used to document '''the source code''' of Linny-r.
+This wiki will be used to document '''the source code''' of Linny-r, and summarize its [[Linny-R version history|version history]].
 
 The reference guide for the graphical language and the user guide for the browser-based editor are developed on https://linny-r.info.
 
