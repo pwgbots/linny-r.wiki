@@ -7,7 +7,7 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ''Released on 27 October 2022''
 
 '''Bug fixes:'''
-* Invalid check whether a Linny-R model was created with [[legacy Linny-R software]] caused some entity properties (notably the price of a product) to be ignored while loading a model. This bug (introduced in version 1.1.1) has been resolved.
+* Invalid check whether a Linny-R model was created with [[Linny-R legacy software]] caused some entity properties (notably the price of a product) to be ignored while loading a model. This bug (introduced in version 1.1.1) has been resolved.
 * The new browser tab that opens after clicking the ''Render diagram as PNG'' button displayed an "image not found" rectangle. This bug (introduced in version 1.1.9) has been resolved.  
 
 ===Version 1.1.11===
