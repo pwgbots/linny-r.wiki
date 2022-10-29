@@ -1,9 +1,17 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.1.13 🚧===
+===Upcoming: 1.1.14 🚧===
 ''To be released in the near future''
 
-==✔️ '''Current: 1.1.12'''==
+==✔️ '''Current: 1.1.13'''==
+''Released on 29 October 2022''
+
+'''Feature enhancement:'''
+* Importing a [[Linny-R legacy software]] model now creates datasets for time series data associated with product bounds.
+'''Bug fixes:'''
+* Cost price calculation was less complete than in versions 1.0.x; this has been resolved, and when a product cost price = 0 because it has only incoming links having 0% share-of-cost, this is now denoted by the ¢ symbol.  
+
+===Version 1.1.12===
 ''Released on 27 October 2022''
 
 '''Bug fixes:'''
