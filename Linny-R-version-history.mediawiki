@@ -3,6 +3,12 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ===Upcoming: 1.1.14 🚧===
 ''To be released in the near future''
 
+'''Feature enhancement:'''
+* Dataset modifiers can now be selected (using '''Shift'''-click) as the '''default''' modifier to indicate that this modifier should be evaluated during "normal" runs (i.e., by clicking the ''Solve'' button). This facilitates (pre-)testing specific experiment runs without using the ''Experiment Manager''.
+* Alt-click on a list item in the ''Dataset Manager'' or the ''Equation Manager'' now also opens the appropriate edit dialog (so same behavior as for double-click).
+* Importing a [[Linny-R legacy software]] model now also creates datasets for time series data associated with process bounds and product prices. Moreover, for "reversible" processes the LB is set to -UB to produce similar model behavior.
+
+
 ==✔️ '''Current: 1.1.13'''==
 ''Released on 29 October 2022''
 
