@@ -1,9 +1,22 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.1.16 🚧===
+===Upcoming: 1.1.18 🚧===
 ''To be released in the near future''
 
-==✔️ '''Current: 1.1.15'''==
+==✔️ '''Current: 1.1.17'''==
+''Released on 7 November 2022''
+
+Bug fix:
+* Time-out for version check in main script was too short, resulting in false "failure". Time-out now set to 5 seconds.
+
+===Version 1.1.16===
+''Released on 7 November 2022''
+
+Bug fixes:
+* Model property <tt>look-ahead</tt> was not read properly from the model file.
+* Version check in main script <tt>server.js</tt> would "hang" when computer was not connected to the internet. Fixed by adding a time-out.
+
+===Version 1.1.15===
 ''Released on 1 November 2022''
 
 '''Bug fix:'''
