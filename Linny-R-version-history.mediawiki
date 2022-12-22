@@ -1,9 +1,16 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.1.18 🚧===
+===Upcoming: 1.1.19 🚧===
 ''To be released in the near future''
 
-==✔️ '''Current: 1.1.17'''==
+==✔️ '''Current: 1.1.18'''==
+''Released on 22 December 2022''
+
+Bug fixes:
+* When including a module, link attribute <tt>delay</tt> was referenced instead of <tt>flow_delay</tt>.
+* %23 was not converted back to # before the XML of modules was parsed. 
+
+===Version 1.1.17===
 ''Released on 7 November 2022''
 
 Bug fix:
