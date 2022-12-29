@@ -7,9 +7,9 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ''Released on 29 December 2022''
 
 Bug fixes:
-* variables legend was called without argument list (poor fix in previous release -- apologies!)
-* peak level array not defined for products
-* note fields now also use default attributes
+* Variables legend was called without argument list (poor fix in previous release -- apologies!)
+* Peak level array now also works for products
+* Note fields now also use default attributes when no attribute is specified
 
 ===Version 1.1.19===
 ''Released on 28 December 2022''
