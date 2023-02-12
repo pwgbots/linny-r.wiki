@@ -1,9 +1,16 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.1.21 🚧===
+===Upcoming: 1.1.22 🚧===
 ''To be released in the near future''
 
-==✔️ '''Current: 1.1.20'''==
+==✔️ '''Current: 1.1.21'''==
+''Released on 12 February 2023''
+
+Bug fixes:
+* Drag/drop of equation from Finder to Chart Manager now works as intended
+* Improvised patch fixes most "unbounded or infeasible" error when model is solved in multiple rounds
+
+===Version 1.1.20===
 ''Released on 29 December 2022''
 
 Bug fixes:
