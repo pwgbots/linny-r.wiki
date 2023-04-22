@@ -7,7 +7,7 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ''Released on 22 April 2023''
 
 '''Feature enhancement:'''
-* Run results of a selected experiment can now be downloaded as CSV file by clicking on the download button at the bottom-left of the _Experiment manager_ dialog.
+* Run results of a selected experiment can now be downloaded as CSV file by clicking on the download button at the bottom-left of the ''Experiment manager'' dialog.
 
 ===Version 1.1.21===
 ''Released on 12 February 2023''
