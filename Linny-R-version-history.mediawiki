@@ -11,6 +11,7 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 
 Bug fixes:
 * Conditional expressions sometimes reported a stack error instead of the computation error like #DIV0 because the <tt>jump_if_false</tt> instruction ''always'' popped the top element. This has been resolved.
+* When nodejs.com website cannot be reached to detect the latest version number, Linny-R interpreted this as if a new version had been released. This has been resolved.
 
 ===Version 1.1.21===
 ''Released on 12 February 2023''
