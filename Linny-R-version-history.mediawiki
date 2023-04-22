@@ -9,6 +9,9 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 '''Feature enhancement:'''
 * Run results of a selected experiment can now be downloaded as CSV file by clicking on the download button at the bottom-left of the ''Experiment manager'' dialog.
 
+Bug fixes:
+* Conditional expressions sometimes reported a stack error instead of the computation error like #DIV0 because the <tt>jump_if_false</tt> instruction ''always'' popped the top element. This has been resolved.
+
 ===Version 1.1.21===
 ''Released on 12 February 2023''
 
