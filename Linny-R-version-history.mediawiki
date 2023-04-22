@@ -1,9 +1,15 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.1.22 🚧===
+===Upcoming: 1.1.23 🚧===
 ''To be released in the near future''
 
-==✔️ '''Current: 1.1.21'''==
+==✔️ '''Current: 1.1.22'''==
+''Released on 22 April 2023''
+
+'''Feature enhancement:'''
+* Run results of a selected experiment can now be downloaded as CSV file by clicking on the download button at the bottom-left of the _Experiment manager_ dialog.
+
+===Version 1.1.21===
 ''Released on 12 February 2023''
 
 Bug fixes:
