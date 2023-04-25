@@ -1,9 +1,17 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.1.23 🚧===
+===Upcoming: 1.1.24 🚧===
 ''To be released in the near future''
 
-==✔️ '''Current: 1.1.22'''==
+==✔️ '''Current: 1.1.23'''==
+''Released on 24 April 2023''
+
+Bug fixes:
+* Download option for experiment results now also includes outcome datasets and equations.
+* Exceptional values such as "undefined" now result in an empty cell.
+* Empty cells for shorter series are now added as such, so the columns no longer shift left.
+
+===Version 1.1.22===
 ''Released on 22 April 2023''
 
 '''Feature enhancement:'''
