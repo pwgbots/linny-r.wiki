@@ -3,6 +3,10 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ===Upcoming: 1.1.24 🚧===
 ''To be released in the near future''
 
+Bug fixes:
+
+* Script no longer breaks when saving a model as "black-boxed" module in a repository.
+
 ==✔️ '''Current: 1.1.23'''==
 ''Released on 24 April 2023''
 
