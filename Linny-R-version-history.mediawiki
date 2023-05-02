@@ -21,7 +21,7 @@ Bug fixes:
 ===Version 1.1.22===
 ''Released on 22 April 2023''
 
-'''Feature enhancement:'''
+Feature enhancement:
 * Run results of a selected experiment can now be downloaded as CSV file by clicking on the download button at the bottom-left of the ''Experiment manager'' dialog.
 
 Bug fixes:
@@ -75,13 +75,13 @@ Bug fixes:
 ===Version 1.1.15===
 ''Released on 1 November 2022''
 
-'''Bug fix:'''
+Bug fix:
 * Last character of URL was trimmed, resulting in warning that connection with online repository failed. This has been resolved.
 
 ===Version 1.1.14===
 ''Released on 30 October 2022''
 
-'''Feature enhancement:'''
+Feature enhancement:
 * Dataset modifiers can now be selected (using '''Shift'''-click) as the '''default''' modifier to indicate that this modifier should be evaluated during "normal" runs (i.e., by clicking the ''Solve'' button). This facilitates (pre-)testing specific experiment runs without using the ''Experiment Manager''.
 * Alt-click on a list item in the ''Dataset Manager'' or the ''Equation Manager'' now also opens the appropriate edit dialog (so same behavior as for double-click).
 * Importing a [[Linny-R legacy software]] model now also creates datasets for time series data associated with process bounds and product prices. Moreover, for "reversible" processes the LB is set to -UB to produce similar model behavior.
@@ -89,22 +89,23 @@ Bug fixes:
 ===Version 1.1.13===
 ''Released on 29 October 2022''
 
-'''Feature enhancement:'''
+Feature enhancement:
 * Importing a [[Linny-R legacy software]] model now creates datasets for time series data associated with product bounds.
-'''Bug fixes:'''
+
+Bug fixes:
 * Cost price calculation was less complete than in versions 1.0.x; this has been resolved, and when a product cost price = 0 because it has only incoming links having 0% share-of-cost, this is now denoted by the ¢ symbol.  
 
 ===Version 1.1.12===
 ''Released on 27 October 2022''
 
-'''Bug fixes:'''
+Bug fixes:
 * Invalid check whether a Linny-R model was created with [[Linny-R legacy software]] caused some entity properties (notably the price of a product) to be ignored while loading a model. This bug (introduced in version 1.1.1) has been resolved.
 * The new browser tab that opens after clicking the ''Render diagram as PNG'' button displayed an "image not found" rectangle. This bug (introduced in version 1.1.9) has been resolved.  
 
 ===Version 1.1.11===
 ''Released on 17 October 2022''
 
-'''Feature enhancement:'''
+Feature enhancement:
 * Server log messages are now prefixed with date and time.
 * Check for updates is repeated every 8 hours.
 * If solver license (if needed) has expired, this is signaled more clearly
@@ -115,7 +116,7 @@ Bug fixes:
 ===Version 1.1.10===
 ''Released on 16 October 2022''
 
-'''Feature enhancement:'''
+Feature enhancement:
 * The auto-saving feature now stores auto-saved models in the `autosave` sub-directory of the user workspace. Files used to be stored in the local storage of the browser, and this imposed limits on the model size. Now even very large models will be auto-saved while editing.
 Note that a model is stored in a file having a name based on the model and author names as specified in the ''Model properties'' dialog. As long as these properties are unchanged, auto-saving will '''overwrite''' the earlier auto-saved file.  
 
