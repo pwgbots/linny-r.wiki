@@ -109,7 +109,8 @@ Feature enhancement:
 * Server log messages are now prefixed with date and time.
 * Check for updates is repeated every 8 hours.
 * If solver license (if needed) has expired, this is signaled more clearly
-'''Bug fixes:'''
+
+Bug fixes:
 * DOMException "play() failed ..." at startup is now handled properly.
 * Special symbols that did not display on macOS (notably the start-up and shut-down link multipliers) have been replaced by similar symbols that ''do'' display. 
 
