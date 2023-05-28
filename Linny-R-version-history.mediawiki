@@ -21,7 +21,7 @@ Bug fixes:
 * Note fields now take into account the default modifier of a dataset
 
 Potential incompatibilities:
-* In models that have expressions that use variables with offsets that anchor to the last time step of the simulation period (using <tt>@f</tt> to denote "final"), these anchors should be replaced by <tt>@l</tt> (for "last"), as the <tt>@f</tt> anchor now denotes "first". This change was needed to free the anchor <tt>@i</tt> (for "initial") which now denotes the index variable <tt>i</ii> of the first ''iterator'' dimension.
+* In models that have expressions that use variables with offsets that anchor to the last time step of the simulation period (using <tt>@f</tt> to denote "final"), these anchors should be replaced by <tt>@l</tt> (for "last"), as the <tt>@f</tt> anchor now denotes "first". This change was needed to free the anchor <tt>@i</tt> (for "initial") which now denotes the index variable <tt>i</tt> of the first ''iterator'' dimension.
 
 
 ==✔️ '''Current: 1.1.23'''==
