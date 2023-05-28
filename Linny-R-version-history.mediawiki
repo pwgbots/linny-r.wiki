@@ -4,10 +4,10 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ''To be released in the near future''
 
 Feature enhancements:
-* Scale units have become more functional. Although modelers are still free to define units as they like, they can now define conversion relations between scale units (dialog is accessed via the '''Model settings''' dialog). Moreover, the scale units can be used as constants in expressions to enhance clarity (e.g., <code>[P|L]*kWh/MJ</code> to compute the level of P (having unit MJ) in kWh). As a first "try-out", ''note fields'' can now convert units: if product P has unit ''MJ'', and the modeler has defined the relation ''kWh'' = 3.6 ''MJ'' then <code>[[P->kWh]]</code> will display the level of P divided by 3.6, followed by ''kWh''.<br>
-'''Future enhancements to be implemented later:'''
-## Define scale unit for a chart so that all variables are scaled to that unit (with warnings if a unit conversion is inconsistent with the scale unit definitions, e.g., ''ton'' is scaled to ''kWh'');
-##Unit consistency checking on expressions.
+* Scale units have become more functional. Although modelers are still free to define units as they like, they can now define conversion relations between scale units (dialog is accessed via the '''Model settings''' dialog). Moreover, the scale units can be used as constants in expressions to enhance clarity (e.g., <code>[P|L]*kWh/MJ</code> to compute the level of P (having unit MJ) in kWh). As a first "try-out", ''note fields'' can now convert units: if product P has unit ''MJ'', and the modeler has defined the relation ''kWh'' = 3.6 ''MJ'' then <code>[[P->kWh]]</code> will display the level of P divided by 3.6, followed by ''kWh''.
+:'''Future enhancements to be implemented later:'''
+:# Define scale unit for a chart so that all variables are scaled to that unit (with warnings if a unit conversion is inconsistent with the scale unit definitions, e.g., ''ton'' is scaled to ''kWh'');
+:#Unit consistency checking on expressions.
 * The ''Experiment manager'' now features two new categories of dimensions (next to ''settings'' dimensions and the ''actors'' dimension)
 ** The ''iterator'' dimensions permit to define ranges for index variables <tt>i</tt>, <tt>j</tt> and <tt>k</tt> as dimensions. These index variables can be used in expressions, and also as indices in array-type datasets ''(minor incompatibility risk -- see below)''.
 ** The ''combination'' dimensions permit grouping selectors from other dimensions under a single selector. This allows for more elegant experiment designs.
