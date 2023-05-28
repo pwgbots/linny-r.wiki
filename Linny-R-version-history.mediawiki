@@ -1,19 +1,22 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.1.24 🚧===
+===Upcoming: 1.2.0 🚧===
 ''To be released in the near future''
 
 Feature enhancements:
 * Scale units have become more functional. Although modelers are still free to define units as they like, they can now define conversion relations between scale units (dialog is accessed via the '''Model settings''' dialog). Moreover, the scale units can be used as constants in expressions to enhance clarity (e.g., <code>[P|L]*kWh/MJ</code> to compute the level of P (having unit MJ) in kWh). As a first "try-out", ''note fields'' can now convert units: if product P has unit ''MJ'', and the modeler has defined the relation ''kWh'' = 3.6 ''MJ'' then <code>[[P->kWh]]</code> will display the level of P divided by 3.6, followed by ''kWh''. '''Future enhancements:''' (1) Define scale unit for a chart so that all variables are scaled to that unit (with warnings if a unit conversion is inconsistent with the scale unit definitions, e.g., ''ton'' is scaled to ''kWh''), and (2) Unit consistency checking on expressions.
 * The ''Experiment manager'' now features two new categories of dimensions (next to ''settings'' dimensions and the ''actors'' dimension). The ''iterator'' dimensions permit to define ranges for index variables <tt>i</tt>, <tt>j</tt> and <tt>k</tt> as dimensions. The index variables can be used in expressions, and also as indices in array-type datasets. The ''combination'' dimensions permit grouping selectors from other dimensions under a single selector. This allows for more elegant experiment designs.
 * Memory usage when sending a large model file to the server is significantly reduced at a small cost in computation time. 
-* The list of datasets in the ''Dataset manager'' now reflects which datasets have series data (4 vertical dots; 4 stacked bars for arrays), and whether they have a default modifier (name in purple italics) 
+* The list of datasets in the ''Dataset manager'' now reflects which datasets have series data (4 vertical dots; 4 stacked bars for arrays), and whether they have a default modifier (name in purple italics)
+* Equations can now also be passed "by reference" as arguments for special operators
 
 Bug fixes:
 * Renaming a cluster now frees the old name so it can be used for some other entity.
 * Script no longer breaks when saving a model as "black-boxed" module in a repository.
 * Note fields now take into account the default modifier of a dataset
 
+Potential incompatibilities:
+* In models that have expressions that use variables with offsets that anchor to the last time step of the simulation period (using <tt>@f</tt> to denote "final"), these anchors should be replaced by <tt>@l</tt> (for "last"), as the <tt>@f</tt> anchor now denotes "first". This change was needed to free the anchor <tt>@i</tt> (for "initial") which now denotes the index variable <tt>i</ii> of the first ''iterator'' dimension.
 
 ==✔️ '''Current: 1.1.23'''==
 ''Released on 24 April 2023''
