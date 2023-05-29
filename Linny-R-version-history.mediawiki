@@ -12,13 +12,14 @@ Feature enhancements:
 ** The ''iterator'' dimensions permit to define ranges for index variables <tt>i</tt>, <tt>j</tt> and <tt>k</tt> as dimensions. These index variables can be used in expressions, and also as indices in array-type datasets ''(minor incompatibility risk -- see below)''.
 ** The ''combination'' dimensions permit grouping selectors from other dimensions under a single selector. This allows for more elegant experiment designs.
 * Memory usage when sending a large model file to the server is significantly reduced at a small cost in computation time. 
-* The list of datasets in the ''Dataset manager'' now indicates with four vertical dots &#x205E; which datasets have series data (four lines &#x2263; for arrays), and whether they have a default modifier (name in purple italics)
-* Equations can now also be passed "by reference" as arguments for special operators
+* The list of datasets in the ''Dataset manager'' now indicates with four vertical dots &#x205E; which datasets have series data (four lines &#x2263; for arrays), and whether they have a default modifier (name in purple italics).
+* Equations can now also be passed "by reference" as arguments for special operators.
 
 Bug fixes:
 * Renaming a cluster now frees the old name so it can be used for some other entity.
 * Script no longer breaks when saving a model as "black-boxed" module in a repository.
-* Note fields now take into account the default modifier of a dataset
+* Equations defined in a module now are prefixed when that module is included in the model.
+* Note fields now take into account the default modifier of a dataset.
 
 Potential incompatibilities:
 * In models that have expressions that use variables with offsets that anchor to the last time step of the simulation period (using <tt>@f</tt> to denote "final"), these anchors should be replaced by <tt>@l</tt> (for "last"), as the <tt>@f</tt> anchor now denotes "first". This change was needed to free the anchor <tt>@i</tt> (for "initial") which now denotes the index variable <tt>i</tt> of the first ''iterator'' dimension.
