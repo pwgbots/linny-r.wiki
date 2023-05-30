@@ -1,7 +1,10 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.2.0 🚧===
+===Upcoming: 1.2.1 🚧===
 ''To be released in the near future''
+
+==✔️ '''Current: 1.2.0'''==
+''Released on 30 May 2023''
 
 Feature enhancements:
 * Scale units have become more functional. Although modelers are still free to define units as they like, they can now define conversion relations between scale units (dialog is accessed via the '''Model settings''' dialog). Moreover, the scale units can be used as constants in expressions to enhance clarity (e.g., <code>[P|L]*kWh/MJ</code> to compute the level of P (having unit MJ) in kWh). As a first "try-out", ''note fields'' can now convert units: if product P has unit ''MJ'', and the modeler has defined the relation ''kWh'' = 3.6 ''MJ'' then <code>[[P->kWh]]</code> will display the level of P divided by 3.6, followed by ''kWh''.
@@ -27,7 +30,7 @@ Potential incompatibilities:
 * In models that have expressions that use variables with offsets that anchor to the last time step of the simulation period (using <tt>@f</tt> to denote "final"), these anchors should be replaced by <tt>@l</tt> (for "last"), as the <tt>@f</tt> anchor now denotes "first". This change was needed to free the anchor <tt>@i</tt> (for "initial") which now denotes the index variable <tt>i</tt> of the first ''iterator'' dimension.
 
 
-==✔️ '''Current: 1.1.23'''==
+===Version 1.1.23===
 ''Released on 24 April 2023''
 
 Bug fixes:
