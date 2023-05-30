@@ -12,11 +12,12 @@ Feature enhancements:
 ** The ''iterator'' dimensions permit to define ranges for index variables <tt>i</tt>, <tt>j</tt> and <tt>k</tt> as dimensions. These index variables can be used in expressions, and also as indices in array-type datasets ''(minor incompatibility risk -- see below)''.
 ** The ''combination'' dimensions permit grouping selectors from other dimensions under a single selector. This allows for more elegant experiment designs.
 * Memory usage when sending a large model file to the server is significantly reduced at a small cost in computation time. 
-* The list of datasets in the ''Dataset manager'' now indicates with four vertical dots &#x205E; which datasets have series data (four lines &#x2263; for arrays), and whether they have a default modifier (name in purple italics).
+* The list of datasets in the ''Dataset manager'' now indicates with four vertical dots &#x205E; which datasets have series data (four lines &#x2263; for arrays), with &#x2045; whether they have modifiers, and whether they have a default modifier (name in bold-face purple).
 * Equations can now also be passed "by reference" as arguments for special operators.
 
 Bug fixes:
 * Renaming a cluster now frees the old name so it can be used for some other entity.
+* Name changes are now also applied to parameters and outcomes of the sensitivity analysis.
 * Script no longer breaks when saving a model as "black-boxed" module in a repository.
 * Equations defined in a module now are prefixed when that module is included in the model.
 * Note fields now take into account the default modifier of a dataset.
