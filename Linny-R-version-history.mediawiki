@@ -20,6 +20,7 @@ Bug fixes:
 * Script no longer breaks when saving a model as "black-boxed" module in a repository.
 * Equations defined in a module now are prefixed when that module is included in the model.
 * Note fields now take into account the default modifier of a dataset.
+* Note fields now are prefixed (or bound to a parameter) when a module is included.
 
 Potential incompatibilities:
 * In models that have expressions that use variables with offsets that anchor to the last time step of the simulation period (using <tt>@f</tt> to denote "final"), these anchors should be replaced by <tt>@l</tt> (for "last"), as the <tt>@f</tt> anchor now denotes "first". This change was needed to free the anchor <tt>@i</tt> (for "initial") which now denotes the index variable <tt>i</tt> of the first ''iterator'' dimension.
