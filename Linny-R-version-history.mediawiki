@@ -7,6 +7,9 @@ Feature enhancements:
 * Scrollable lists in most dialogs can now also be navigated using UP and DOWN keys (and Enter to emulate double-click/Alt-click).
 * Double-clicking (or Alt-clicking) an entity in the ''Finder'' now opens the properties dialog for this entity.
 * A product can now also be added to the focal cluster by drag-dropping it from the ''Finder'' onto the model diagram.
+* Double-clicking an module in the ''Repository browser'' now prompts for inclusion instead of loading it as a model.
+* When loading a module (as model) from a repository, the ''Repository browser'' asks for confirmation.
+* The context-sensitive number symbol # now also evaluates as a number for entities having a prefix that ends with a number.
 
 Bug fixes:
 * Dimensions in drop-down box of the ''Experiment manager'' are now orthogonal.
