@@ -3,6 +3,14 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ===Upcoming: 1.2.1 🚧===
 ''To be released in the near future''
 
+Feature enhancements:
+* Scrollable lists in most dialogs can now also be navigated using UP and DOWN keys (and Enter to emulate double-click/Alt-click).
+* Double-clicking (or Alt-clicking) an entity in the ''Finder'' now opens the properties dialog for this entity.
+* A product can now also be added to the focal cluster by drag-dropping it from the ''Finder'' onto the model diagram.
+
+Bug fixes:
+* Dimensions in drop-down box of the ''Experiment manager'' are now orthogonal.
+
 ==✔️ '''Current: 1.2.0'''==
 ''Released on 30 May 2023''
 
