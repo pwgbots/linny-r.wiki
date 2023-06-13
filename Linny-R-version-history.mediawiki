@@ -4,7 +4,7 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ''To be released in the near future''
 
 Feature enhancements:
-* The ''Dataset manager'' now provides the option to expand/collapse groups of datasets having the same prefix. For example, when a model contains datasets "XXX: abc" and "XXX: cde", then these will show as a line "&#x25C0; XXX" that can be expanded to show "abc" and "cde" (indented) below. This is especially useful when a model comprises numerous included modules. Nested prefixes (e.g., "XXX: YYY: abc") are supported.
+* The ''Dataset manager'' now provides the option to expand/collapse groups of datasets having the same prefix. For example, when a model contains datasets "XXX: abc" and "XXX: cde", then these will show as a line "&#x25BA; XXX" that can be expanded to show "abc" and "cde" (indented) below. This is especially useful when a model comprises numerous included modules. Nested prefixes (e.g., "XXX: YYY: abc") are supported.
 * Filter patterns (used in the ''Finder'' and the ''Dataset manager'', and when aggregating over multiple entities in an expression) now accept = and ~ to indicate that a sub-pattern must be matched exactly, or must be at the beginning of a match. For example, pattern <tt>=xx</tt> will match '''only''' with name "xx", while <tt>~xx</tt> will match with any name that begins with "xx", and plain <tt>xx</tt> will match with any name that contains "xx".
 * Experiments used to require inclusion of at least one chart to be executable, and experiments would duplicate expression variables when used in an included chart. Experiments can now also be executed without included charts, provided that the model defines at least one expression or outcome dataset.
   
