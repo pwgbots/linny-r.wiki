@@ -7,11 +7,11 @@ Feature enhancements:
 * The ''Dataset manager'' now provides the option to expand/collapse groups of datasets having the same prefix. For example, when a model contains datasets "XXX: abc" and "XXX: cde", then these will show as a line "&#x25BA; XXX" that can be expanded to show "abc" and "cde" (indented) below. This is especially useful when a model comprises numerous included modules. Nested prefixes (e.g., "XXX: YYY: abc") are supported.
 * Filter patterns (used in the ''Finder'' and the ''Dataset manager'', and when aggregating over multiple entities in an expression) now accept = and ~ to indicate that a sub-pattern must be matched exactly, or must be at the beginning of a match. For example, pattern <tt>=xx</tt> will match '''only''' with name "xx", while <tt>~xx</tt> will match with any name that begins with "xx", and plain <tt>xx</tt> will match with any name that contains "xx".
 * Experiments used to require inclusion of at least one chart to be executable, and experiments would duplicate expression variables when used in an included chart. Experiments can now also be executed without included charts, provided that the model defines at least one expression or outcome dataset.
-  
+
 Bug fixes:
 * Drag/drop of equation from ''Finder'' to ''Chart manager'' now works as intended.
 * When loading a model, default dataset selectors containing upper case letters are now recognized.
- 
+
 ==✔️ '''Current: 1.2.1'''==
 ''Released on 1 June 2023''
 
