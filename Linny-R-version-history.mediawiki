@@ -11,6 +11,7 @@ Feature enhancements:
 Bug fixes:
 * Drag/drop of equation from ''Finder'' to ''Chart manager'' now works as intended.
 * When loading a model, default dataset selectors containing upper case letters are now recognized.
+* Offset anchors <tt>c</tt>, <tt>p</tt> and <tt>n</tt> now also evaluate correctly for expressions evaluated only '''after''' optimization. 
 
 ==✔️ '''Current: 1.2.1'''==
 ''Released on 1 June 2023''
