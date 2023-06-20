@@ -1,6 +1,6 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.2.2 🚧===
+===Upcoming: 1.3.0 🚧===
 ''To be released in the near future''
 
 Feature enhancements:
