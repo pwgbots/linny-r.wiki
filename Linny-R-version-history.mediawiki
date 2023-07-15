@@ -15,7 +15,7 @@ Bug fixes:
 * Drag/drop of equation from ''Finder'' to ''Chart manager'' now works as intended.
 * When loading a model, default dataset selectors containing upper case letters are now recognized.
 * Offset anchors <tt>c</tt>, <tt>p</tt> and <tt>n</tt> now also evaluate correctly for expressions evaluated only '''after''' optimization.
-* Equation names that include an ampersand &amp; no longer cause invalid XML when saving a model after running experiments. 
+* Equation names that include an ampersand &amp; no longer cause invalid XML when saving a model after running experiments.
 
 ==✔️ '''Current: 1.2.1'''==
 ''Released on 1 June 2023''
