@@ -10,13 +10,14 @@ Feature enhancements:
 * Experiments used to require inclusion of at least one chart to be executable, and experiments would duplicate expression variables when used in an included chart. Experiments can now also be executed without included charts, provided that the model defines at least one expression or outcome dataset.
 * When issues have occurred during model execution, a yellow navigation panel appears on the information line. The buttons on this pane permit viewing the warnings while jumping to the time step in which the issue occurred.
 * To facilitate setting identical colors for chart variables in different charts, clicking the color box of one variable will "copy" its color, which can then be "pasted" by Shift-clicking the color box when editing the properties of some other chart variable.
-* Copy/paste is now supported, also across models when these are edited in different tabs or windows of the same browser. Copied selections are stored as XML in the local storage of the browser, and remain there for max. 8 hours. In case of name conflicts, the modeler is prompted for resolution strategies. The original "Clone selection" action can still be performed, but now by ''Shift''-clicking the ''Copy'' button. '''''Work in progress, still'''''
+* '''''Work in progress:''''' Copy/paste will be supported, also across models when these are edited in different tabs or windows of the same browser. Copied selections will be stored as XML in the local storage of the browser, and remain there for max. 8 hours. If pasting to a model causes name conflicts, the modeler is prompted for resolution strategies. Until this feature has been implemented and sufficiently tested, clicking the ''Copy'' and ''Paste'' buttons will only generate a notification. The original "Clone selection" action can still be performed, but now by ''Shift''-clicking the ''Copy'' button. 
 
 Bug fixes:
 * Drag/drop of equation from ''Finder'' to ''Chart manager'' now works as intended.
 * When loading a model, default dataset selectors containing upper case letters are now recognized.
 * Offset anchors <tt>c</tt>, <tt>p</tt> and <tt>n</tt> now also evaluate correctly for expressions evaluated only '''after''' optimization.
 * Equation names that include an ampersand &amp; no longer cause invalid XML when saving a model after running experiments.
+* The command line version (script <tt>console.js</tt>) has been updated to be compliant with changes made to the GUI implementation. 
 
 ==✔️ '''Current: 1.2.1'''==
 ''Released on 1 June 2023''
