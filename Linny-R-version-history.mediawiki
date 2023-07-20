@@ -12,9 +12,12 @@ Feature enhancements:
 
 Feature enhancement:
 * When the path that can be specified for a dataset is relative, the data file will be loaded from the directory <tt>user/data</tt> in the Linny-R working directory.
+* The command line version of Linny-R <tt>console.js</tt> offers two more options:
+** <tt>data=[path]</tt> will look for series data files in ''[path]'' instead of the default location ''(main)''<tt>/user/data</tt>.
+** <tt>report=[name]</tt> will write run results to ''[name]''<tt>-series.txt</tt> and ''[name]''<tt>-stats.txt</tt> in ''(workspace)''<tt>/reports</tt> instead of the console.
 
 Bug fixes:
-* The command line version of Linny-R (<tt>console.js</tt>) has been updated so that it no longer breaks when loading a model.
+* Script <tt>console.js</tt>) no longer breaks when loading a model.
 
 
 ===Version 1.3.0===
