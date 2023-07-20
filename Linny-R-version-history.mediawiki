@@ -17,7 +17,6 @@ Feature enhancement:
 ** <tt>report=[name]</tt> will write run results to ''[name]''<tt>-series.txt</tt> and ''[name]''<tt>-stats.txt</tt> in ''(workspace)''<tt>/reports</tt> instead of the console.
 
 Bug fixes:
-* Script <tt>console.js</tt> no longer breaks when loading a model.
 * Finally (?!) resolved ''Chart Manager'' toggling wrongly when running experiment.
 
 
