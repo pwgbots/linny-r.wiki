@@ -5,7 +5,10 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 
 Feature enhancements:
 * Copy/paste across clusters and models will be implemented further.
-* Prefixed equations will be displayed as a hierarchy in the ''Equation manager'' (similar to datasets in the ''Dataset manager'').  
+* Prefixed equations will be displayed as a hierarchy in the ''Equation manager'' (similar to datasets in the ''Dataset manager'').
+
+Bug fixes:
+* Documentation text for clusters was not stored in a model file. This has been resolved.
 
 ==✔️ '''Current: 1.3.1'''==
 ''Released on 20 July 2023''
