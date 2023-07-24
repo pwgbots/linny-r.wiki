@@ -4,7 +4,8 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ''To be released in the near future''
 
 Feature enhancements:
-* Copy/paste across clusters and models will be implemented further.
+* Copy/paste across clusters and models now works reasonably well.
+* The server and console now detect whether CPLEX is installed, and will then use this solver if Gurobi is not available.
 * Prefixed equations will be displayed as a hierarchy in the ''Equation manager'' (similar to datasets in the ''Dataset manager'').
 
 Bug fixes:
