@@ -5,14 +5,20 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 
 Feature enhancements:
 * Copy/paste across clusters and models now works reasonably well.
-* The server and console now detect whether CPLEX is installed, and will then use this solver if Gurobi is not available.
 * Prefixed equations will be displayed as a hierarchy in the ''Equation manager'' (similar to datasets in the ''Dataset manager'').
+
+==✔️ '''Current: 1.3.2'''==
+''Released on 27 July 2023''
+
+Feature enhancements:
+* The server and console now detect whether SCIP is installed, and will then use this solver if Gurobi is not available.
+* Primitive copy/paste across clusters and models (work in progress).
 
 Bug fixes:
 * Documentation text for clusters was not stored in a model file. This has been resolved.
 * Grouping by prefix now properly handles accents and upper/lower case
 
-==✔️ '''Current: 1.3.1'''==
+===Version 1.3.0===
 ''Released on 20 July 2023''
 
 Feature enhancement:
