@@ -1,15 +1,21 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.3.3 🚧===
+===Upcoming: 1.3.4 🚧===
 ''To be released in the near future''
 
 Feature enhancements:
 * Copy/paste across clusters and models now works reasonably well.
 * Prefixed equations will be displayed as a hierarchy in the ''Equation manager'' (similar to datasets in the ''Dataset manager'').
 
+==✔️ '''Current: 1.3.3'''==
+''Released on 28 July 2023''
+
+Feature enhancements:
+* The server and console now detect whether CPLEX is installed, and will then use this solver if Gurobi is not available.
+
 Bugfixes:
-* The "no slack" option for products now also works as intended for (implicit) sinks.
 * SCIP solver now reports correctly when model is infeasible or unbounded.
+* The "no slack" option for products now also works as intended for (implicit) sinks.
 
 ==✔️ '''Current: 1.3.2'''==
 ''Released on 27 July 2023''
@@ -22,7 +28,7 @@ Bug fixes:
 * Documentation text for clusters was not stored in a model file. This has been resolved.
 * Grouping by prefix now properly handles accents and upper/lower case
 
-===Version 1.3.0===
+===Version 1.3.1===
 ''Released on 20 July 2023''
 
 Feature enhancement:
