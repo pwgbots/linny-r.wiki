@@ -7,6 +7,9 @@ Feature enhancements:
 * Copy/paste across clusters and models now works reasonably well.
 * Prefixed equations will be displayed as a hierarchy in the ''Equation manager'' (similar to datasets in the ''Dataset manager'').
 
+Bugfixes:
+* The "no slack" option for products now also works as intended for (implicit) sinks.
+
 ==✔️ '''Current: 1.3.2'''==
 ''Released on 27 July 2023''
 
