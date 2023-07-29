@@ -10,6 +10,9 @@ Feature enhancements:
 ==✔️ '''Current: 1.3.4'''==
 ''Released on 29 July 2023''
 
+Minor enhancement:
+* Moving the cursor over local host icon in upper right corner now displays the selected solver.
+
 Bug fixes:
 * Notifications that slight slack (< 10<sup>-4</sup>) is used no longer break the script.
 * Cost price calculation now handles near-zero process levels better.
