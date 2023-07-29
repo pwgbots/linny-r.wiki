@@ -1,13 +1,21 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.3.4 🚧===
+===Upcoming: 1.3.5 🚧===
 ''To be released in the near future''
 
 Feature enhancements:
-* Copy/paste across clusters and models now works reasonably well.
+* Copy/paste across clusters and models will better resolve name conflicts, and update expression attributes.
 * Prefixed equations will be displayed as a hierarchy in the ''Equation manager'' (similar to datasets in the ''Dataset manager'').
 
-==✔️ '''Current: 1.3.3'''==
+==✔️ '''Current: 1.3.4'''==
+''Released on 29 July 2023''
+
+Bug fixes:
+* Notifications that slight slack (< 10<sup>-4</sup>) is used no longer break the script.
+* Cost price calculation now handles near-zero process levels better.
+* Server and console now also detect CPLEX when its path is defined using a separate environment variable. 
+
+===Version 1.3.3===
 ''Released on 28 July 2023''
 
 Feature enhancements:
