@@ -4,8 +4,9 @@ Here you can find summaries of new features and bug fixes for Linny-R versions r
 ''To be released in the near future''
 
 Feature enhancements:
-* Copy/paste across clusters and models will better resolve name conflicts, and update expression attributes.
-* Prefixed equations will be displayed as a hierarchy in the ''Equation manager'' (similar to datasets in the ''Dataset manager'').
+* Better name conflict resolution for copy/paste across clusters and models.
+* Copy/paste also updates expression attributes of added entities.
+* When cursor is moved over a cluster, the total numbers of processes and products it contains are displayed.
 
 Bug fixes:
 * Rename dataset prefix in some cases prompted with partial prefix. This has been resolved.
