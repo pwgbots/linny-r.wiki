@@ -10,6 +10,7 @@ Feature enhancements:
 * Arrows representing "parallel connections" (multiple processes having the same input and output) now only highlight flows as "at upper bound" when '''all''' processes are at their upper bound.
 
 Bug fixes:
+* Statistics for subset of non-zero values (e.g., MEANNZ) are now computed correctly.
 * Rename dataset prefix in some cases prompted with partial prefix. This has been resolved.
 * When editing link properties from the ''Finder'', the script no longer breaks on OK.
  
