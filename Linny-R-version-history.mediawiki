@@ -7,9 +7,11 @@ Feature enhancements:
 * Better name conflict resolution for copy/paste across clusters and models.
 * Copy/paste also updates expression attributes of added entities.
 * When cursor is moved over a cluster, the total numbers of processes and products it contains are displayed.
+* Arrows representing "parallel connections" (multiple processes having the same input and output) now only highlight flows as "at upper bound" when '''all''' processes are at their upper bound.
 
 Bug fixes:
 * Rename dataset prefix in some cases prompted with partial prefix. This has been resolved.
+* When editing link properties from the ''Finder'', the script no longer breaks on OK.
  
 ==✔️ '''Current: 1.3.4'''==
 ''Released on 29 July 2023''
