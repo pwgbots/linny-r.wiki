@@ -1,20 +1,28 @@
 Here you can find summaries of new features and bug fixes for Linny-R versions released via [https://www.npmjs.com/package/linny-r '''npm''']. Documentation on earlier versions (up to 1.0.15) can be found on the Linny-R user information website: [https://linny-r.info].
 
-===Upcoming: 1.3.5 🚧===
+===Upcoming: 1.3.6 🚧===
 ''To be released in the near future''
 
+* Copy/paste also updates expression attributes of added entities.
+
+==✔️ '''Current: 1.3.5'''==
+''Released on 2 August 2023''
+
 Feature enhancements:
-* Better name conflict resolution for copy/paste across clusters and models.
+* Better name conflict resolution for copy/paste across clusters and models. '''''Still work in progress'''''
 * Copy/paste also updates expression attributes of added entities.
 * When cursor is moved over a cluster, the total numbers of processes and products it contains are displayed.
-* Arrows representing "parallel connections" (multiple processes having the same input and output) now only highlight flows as "at upper bound" when '''all''' processes are at their upper bound.
+* The context-sensitive number <tt>#</tt> can (if it can be inferred from the context) now also be used when referencing entities in an expression. For example, when <tt>[Battery #: capacity]</tt> is used in the expression for the upper bound of product <tt>Battery 13</tt>, then it will reference dataset <tt>Battery 13: capacity</tt>. 
+* The context-sensitive number <tt>#</tt> can now also be defined for notes having field tags. When the note text contains a string like, for example, <tt>#123</tt>, someplace before the first field tag, the specified number will be used to substitute <tt>#</tt> in field tags and in the note color expression.
+* When notes having a number are cloned, incremental numbering is applied, i.e., the clone will have the next higher number that is not yet used for some other note in the focal cluster.
 
 Bug fixes:
-* Statistics for subset of non-zero values (e.g., MEANNZ) are now computed correctly.
+* Statistics for subset of non-zero values (e.g., <tt>MEANNZ</tt>) are now computed correctly.
 * Rename dataset prefix in some cases prompted with partial prefix. This has been resolved.
 * When editing link properties from the ''Finder'', the script no longer breaks on OK.
+* After renaming a dataset modifier, the script no longer breaks on OK.
  
-==✔️ '''Current: 1.3.4'''==
+===Version 1.3.4===
 ''Released on 29 July 2023''
 
 Minor enhancement:
