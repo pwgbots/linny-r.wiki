@@ -11,7 +11,9 @@ Feature enhancements:
 
 Feature enhancements:
 * The context-sensitive number <tt>#</tt> can (if it can be inferred from the context) now also be used when referencing entities in an expression. For example, when <tt>[Battery #: capacity]</tt> is used in the expression for the upper bound of product <tt>Battery 13</tt>, then it will reference dataset <tt>Battery 13: capacity</tt>. 
-* The context-sensitive number <tt>#</tt> can now also be defined for notes having field tags. When the note text contains a string like, for example, <tt>#123</tt>, someplace before the first field tag, the specified number will be used to substitute <tt>#</tt> in field tags and in the note color expression.
+* The name of an equation may now contain a wildcard <tt>??</tt>. The associated expression can then use the context-sensitive number <tt>#</tt>, as this will then equal the number that matches the wildcard. For example, if for equation <tt>Equals ?? times t</tt> the expression is <tt># * t</tt>, then a variable <tt>[Equals 5 times t]</tt> will evaluate as 5, 10, 15, ... when the model is run with start time t = 1.
+* The two features mentioned above can be combined: if for equation <tt>Battery ??: percent charged</tt> the expression is <tt>100 * [Battery #|L] / [Battery #|UB]</tt> then a variable <tt>[Battery 7: percent charged]</tt> will evaluate as 100 times the level of Battery 7 divided by the upper bound of Battery 7. 
+* The context-sensitive number <tt>#</tt> can now be defined for notes having field tags. When the note text contains a string like, for example, <tt>#123</tt>, someplace before the first field tag, the specified number will be used to substitute <tt>#</tt> in field tags and in the note color expression.
 * When notes having a number are cloned, incremental numbering is applied, i.e., the clone will have the next higher number that is not yet used for some other note in the focal cluster.
 * Copy/paste also updates expression attributes of added entities.
 * Better name conflict resolution for copy/paste across clusters and models. '''''Still work in progress'''''
