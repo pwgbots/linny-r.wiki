@@ -23,7 +23,7 @@ Bug fixes:
 * Rename dataset prefix in some cases prompted with partial prefix. This has been resolved.
 * When editing link properties from the ''Finder'', the script no longer breaks on OK.
 * After renaming a dataset modifier, the script no longer breaks on OK.
- 
+
 ===Version 1.3.4===
 ''Released on 29 July 2023''
 
