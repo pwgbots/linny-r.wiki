@@ -8,5 +8,3 @@ Bug fixes:
 * After updating the properties of a node selected in the _Finder_, links from/to this node that should be invisible were drawn nonetheless. This has been resolved.
 * Constraint arrows are now drawn correctly when a process on either end is collapsed.
 * Constraint arrows are now redrawn when a node is resized.
-
-The reference guide for the graphical language and the user guide for the browser-based editor are developed on https://linny-r.info.
