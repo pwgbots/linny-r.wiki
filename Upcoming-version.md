@@ -1,7 +1,7 @@
 ### Upcoming version 1.4.4 🚧 ###
 
 Feature enhancements:
-* The _Finder_ now features an _Edit attributes_ button that appears when all listed entities are of the same type, and not datasets or equations. Clicking this button will open the _Edit properties_ dialog for the first listed entity other than _(no actor)_ and _(top cluster)_. Attributes that have identical values for all listed entities are shown in blue, those having different values are shown in red. The attributes that have been modified are highlighted with more emphasis, and when OK is clicked, only these attributes are updated for **all** listed entities. Changing the entity name and/or actor name is prohibited to avoid name conflicts.
+* The _Finder_ now features an _Edit attributes_ button that appears when all listed entities are of the same type, and not datasets or equations. Clicking this button will open the _Edit properties_ dialog for the selected entity, or for the first listed entity other than _(no actor)_ and _(top cluster)_. The input fields for attributes that have identical values for all listed entities are shown in blue; the input fields for attributes having different values are shown in red. The attributes that have been modified are highlighted with more emphasis, and when OK is clicked, only these attributes are updated for **all** listed entities. Changing the entity name and/or actor name is prohibited to avoid name conflicts.
 * The server script now also works with Inkscape 1.3.
 
 Bug fixes:
