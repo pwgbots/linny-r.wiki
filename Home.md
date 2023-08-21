@@ -17,16 +17,17 @@ Bug fixes:
 
 The reference guide for the graphical language and the user guide for the browser-based editor are developed on https://linny-r.info.
 
-> **Note**: This wiki is still in its infancy, but likely to comprise the following parts:
+> **Note**
+> This wiki is still in its infancy, but likely to comprise the following parts:
 
 * [[Linny-R architecture]]
 * [[Directory structure]]
 * Scripts
-:* Model
-:* Controller
-:* GUI (Graphical User Interface)
-:* Server
-:* Console
+   * Model
+   * Controller
+   * GUI (Graphical User Interface)
+   * Server
+   * Console
 * [[HTML]]
 * [[CSS]]
 * [[package.json]]
