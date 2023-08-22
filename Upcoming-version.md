@@ -8,3 +8,14 @@ Bug fixes:
 * After updating the properties of a node selected in the _Finder_, links from/to this node that should be invisible were drawn nonetheless. This has been resolved.
 * Constraint arrows are now drawn correctly when a process on either end is collapsed.
 * Constraint arrows are now redrawn when a node is resized.
+
+### Ideas for more enhancements ###
+
+* Future version (1.5?) will permit sorting variables in charts. This will not change the series data, but reorder the time step sequence. 
+When multiple variables are sorted in a chart, each will be plotted on its own transformed time scale.  
+When sorting a variable "alone", the other variables in chart are plotted on the untransformed time scale.  
+When sorting a variable "leading", all variables in the chart are plotted on the transformed time scale.  
+When multiple variables are sorted "leading", the time scale is transformed on the multi-level sort of these variables, where the plotting order determines first basis for comparison, second basis for comparison, etc.
+* Future version will also permit setting a time step range for a chart. This will limit the plotted time steps, thus reducing the chart width and permitting better formatting charts with a legend.  
+Note that this will also affect what time series data is stored for experiments. This provides an easy way to leave out data on the beginning and end of the simulation period out of the analysis.  
+* Future version will also facilitate plotting data across experiment runs. This option will be provided by the _Experiment Manager_ when in "view results" mode. Then the statistic (typically &mu;) can be selected as usual, but now the run numbers (optionally labeled with their selectors) will be used as x-axis.
