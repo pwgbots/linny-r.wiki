@@ -1,21 +1,15 @@
-### Upcoming version 1.4.4 🚧 ###
+### Upcoming version 1.5.0 🚧 ###
 
 Feature enhancements:
-* The _Finder_ now features an _Edit attributes_ button that appears when all listed entities are of the same type, and not datasets or equations. Clicking this button will open the _Edit properties_ dialog for the selected entity, or for the first listed entity other than _(no actor)_ and _(top cluster)_. The input fields for attributes that have identical values for all listed entities are shown in blue; the input fields for attributes having different values are shown in red. The attributes that have been modified are highlighted with more emphasis, and when OK is clicked, only these attributes are updated for **all** listed entities. Changing the entity name and/or actor name is prohibited to avoid name conflicts.
-* The server script now also works with Inkscape 1.3.
+* To facilitate plotting of load curves for assets, the _Chart Manager_ now permits sorting variables so that their values are plotted in descending or ascending order. This does not change the series data; the time step sequence is re-ordered only when plotting a line.  
+When multiple variables are sorted in a chart, each will be plotted with its own transformed time step sequence.  
+When sorting a variable "alone", the other variables in chart are plotted on the untransformed time step sequence.  
+When sorting a variable as "leader", **all** variables in the chart are plotted on the transformed time step sequence.  
+When multiple variables are sorted as "leader", the time scale is transformed on the multi-level sort of these variables, where the plotting order of the variables in the chart determines the first comparison level, second comparison level, etc.
+* The _Chart Manager_ now also permits setting a time step range for a chart. This limits the plotted time steps, thus reducing the chart width and permitting better formatting charts with a legend.  
+Setting a time step range for a chart also affects what time series data is stored for experiments. This provides an easy way to leave out data on the beginning and end of the simulation period out of the analysis.  
 
-Bug fixes:
-* After updating the properties of a node selected in the _Finder_, links from/to this node that should be invisible were drawn nonetheless. This has been resolved.
-* Constraint arrows are now drawn correctly when a process on either end is collapsed.
-* Constraint arrows are now redrawn when a node is resized.
+### Ideas for future versions ###
 
-### Ideas for more enhancements ###
-
-* Future version (1.5?) will permit sorting variables in charts. This will not change the series data, but reorder the time step sequence. 
-When multiple variables are sorted in a chart, each will be plotted on its own transformed time scale.  
-When sorting a variable "alone", the other variables in chart are plotted on the untransformed time scale.  
-When sorting a variable "leading", all variables in the chart are plotted on the transformed time scale.  
-When multiple variables are sorted "leading", the time scale is transformed on the multi-level sort of these variables, where the plotting order determines first basis for comparison, second basis for comparison, etc.
-* Future version will also permit setting a time step range for a chart. This will limit the plotted time steps, thus reducing the chart width and permitting better formatting charts with a legend.  
-Note that this will also affect what time series data is stored for experiments. This provides an easy way to leave out data on the beginning and end of the simulation period out of the analysis.  
-* Future version will also facilitate plotting data across experiment runs. This option will be provided by the _Experiment Manager_ when in "view results" mode. Then the statistic (typically &mu;) can be selected as usual, but now the run numbers (optionally labeled with their selectors) will be used as x-axis.
+* Facilitate plotting data across experiment runs. This option will be provided by the _Experiment Manager_ when in "view results" mode. Then the statistic (typically &mu;) can be selected as usual, but now the run numbers (optionally labeled with their selectors) will be used as x-axis.
+* Permit actor cash flows (CI, CO and CF) to be added to a diagram as special data products (with unique names like $CF: _actor name_) that can only have outgoing data links (so only to data products), but otherwise behave like regular products. This makes it possible to specify lower and/or upper bounds on the cash flow of actors, or define more sophisticated constraints by summing (weighted) cash flows for several actors in an additional data product, and setting bounds on this data product.
