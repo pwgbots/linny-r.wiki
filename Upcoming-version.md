@@ -1,6 +1,9 @@
 ### Work in progress 🚧 ###
 
-No new release planned for the near future.
+Known bugs:
+* _Chart Manager_ does not update when an entire table row is selected in the _Experiment Manager_.    
+  Will have been resolved in next release.
+  **Workaround:** Shift-click one cell on that row twice (so remove it and add it again to the selection).
 
 ### Ideas for future enhancements ###
 
