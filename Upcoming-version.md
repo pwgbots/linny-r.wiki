@@ -1,9 +1,6 @@
 ### Work in progress 🚧 ###
 
 Known bugs:
-* _Chart Manager_ does not update when an entire table row is selected in the _Experiment Manager_.    
-  Will be fixed in next release.   
-  **Workaround:** Shift-click one cell on that row twice (so remove it and add it again to the selection).
 * Runs result bar charts are flawed when results are negative numbers.  
   Will be fixed in next release. No workaround. 
 
