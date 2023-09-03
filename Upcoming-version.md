@@ -1,7 +1,7 @@
 ### Work in progress 🚧 ###
 
 Known bugs:
-* Runs result bar charts are flawed when results are negative numbers.  
+* _Chart Manager_ displays NaN for y-value when y-scale has an upper range value below 250.  
   Will be fixed in next release. No workaround. 
 
 ### Ideas for future enhancements ###
