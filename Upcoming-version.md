@@ -1,8 +1,8 @@
 ### Work in progress 🚧 ###
 
 Known bugs:
-* _Chart Manager_ displays NaN for y-value when y-scale has an upper range value below 250.  
-  Will be fixed in next release. No workaround. 
+* _Chart Manager_ script breaks when in "view experiment run results as bar chart" mode and "blank" runs are selected (runs that have not been executed and for which hence no data is available yet). After error, chart manager does not respond well. Re-loading the page (i.e., refresh Linny-R in browser) and then reloading the model is necessary. 
+  Will be fixed in next release. Workaround: do not click on row title of results table in _Experiment Manager_. 
 
 ### Ideas for future enhancements ###
 
