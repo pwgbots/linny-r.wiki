@@ -1,10 +1,17 @@
-## Work in progress 🚧 ##
+### Work in progress 🚧 ###
 
 Preparing the release of version 2.0! Although this new release should not introduce any downward compatibility issues, it is a major upgrade because Linny-R will now also support *simulation of power flows through electricity grids*. This means that peculiarities of electrical power flow processes (in particular Kirchhoff's Voltage Law and quadratic transport losses) can be modeled with relatively little effort.
 
-### Feature enhancements ###
+Major feature enhancements:
+* *Mode settings* dialog now features the option *Support power grid options*. When checked, a round orange button appears that will open the *Power grids* dialog. When one or more power grids have been defined, the *Process properties* dialog will feature a power grid drop-down menu. When a specific power grid is specified, the process will behave as a power grid element. Presently, these are assumed to be AC power lines, for which a length (in km) must be specified, which co-determines the reactance of the line, which determines the transport losses. Some later version may also support other types (transformers, DC cables). Note that power grid processes **must** have exactly 1 input link and 1 output link connecting them to regular products. Additionally, they can have links to data products, as these are not considered to be power flows.
+* Processes that represent power grid elements are identified by a colored strip at the bottom of the rectangle. When "collapsed" (i.e., displayed as a small rectangle) the relative load on a line (after the model has been solved) is visualized as a horizontal line across the white part of the rectangle. The thickness of this line is proportional with the square of the relative load (*level* / *upper bound*).
+* Moving the cursor over a power grid process, more detailed process properties are displayed on the status line. When the *Shift* key is pressed and the *Documentation* dialog is visible, the power flows through the cycles of which the process is part are shown as a table. This permits checking whether Kirchhoff's Voltage Law is indeed observed.
+* When a model with power grids is solved, the *Monitor* dialog will display the cycle basis (block 1 only), and also the average losses per grid (for each block).
 
-### Bug fixes ###
+New feature still "work in progess":
+* When connected to internet, the horizontal toolbar features a TeX button that will toggle the viewer for mathematical formulas. The idea is that (in due time for *all* entities in the model) this window will show all equations that Linny-R generates for the entity being viewed (in the same way the *Documentation* dialog does this for comments associated with entities). The formulas are generated as LaTeX code that can be copied to the clipboard. They are rendered to mathematical formulas by KaTeX (a library that is dynamically loaded, hence the need for a live internet connection). 
+
+Bug fixes:
 
 ### How to upgrade the software on your computer ##
 The official release via **Node.js** is planned for late April 2024, but you can add the new features to your current installation (version 1.9.3) by copying the following files from the `linny-r/code/static` directory here on Github to the corresponding directories in the `node_modules/linny-r/static` directory on your computer:
