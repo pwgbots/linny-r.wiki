@@ -14,13 +14,17 @@ New feature still "work in progess":
 
 Minor modifications:
 * Links that close a feedback loop in a process diagram are no longer displayed as dash-dotted arrows.
+* Two-sided bound constraints *lb* <= X <= *ub* are now also used in CPLEX format files.
 
 Bug fixes:
 * Script no longer breaks when renaming a dataset modifier in the *Dataset manager*.
 * When loading a model saved with some earlier version of Linny-R, the *Diagnose infeasible/unbounded problems* option is now checked by default.
+* Equation names are now stored as URI-encoded strings to prevent invalid XML code.
 * The *Chart manager* no longer rounds the y-values displayed for time step t in the lower right corner, so fractions < 1 are now shown.
-* The *Format chart variable* dialog no longer permits line widths &le; 0.
+* The *Format chart variable* dialog no longer permits line widths &le; 0, but now does permit scaling factors as small as 1e-6.
 * Processes that have a *first commit* data link ("investment options") are now also visualized as "committed" (long-dash rim instead of dotted rim) when their initial level is specified as non-zero.
+* Actor cash flow data products are now initialized with correct properties, and properties such as price, *sink*, *source*, *stock* and *integer* can no longer be changed.
+* Actor cash flow data are now properly scaled back from solver results to actual currency units.
 
 
 ### How to upgrade the software on your computer ##
