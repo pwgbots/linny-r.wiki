@@ -12,7 +12,16 @@ New feature still "work in progess":
 * When connected to internet, the horizontal toolbar features a TeX button that will toggle the viewer for mathematical formulas. The idea is that (in due time for *all* entities in the model) this window will show all equations that Linny-R generates for the entity being viewed (in the same way the *Documentation* dialog does this for comments associated with entities). The formulas are generated as LaTeX code that can be copied to the clipboard. They are rendered to mathematical formulas by KaTeX (a library that is dynamically loaded, hence the need for a live internet connection). 
 * By default, decision variables and parameters such as bounds on processes and products are differentiated by generic subscripts (*p* for processes, *q* for products, *a* for actors, etc.). When the *Mathematical formulas* dialog is visible, the entity properties dialogs feature a light purple-shaded input field in the lower right corner that permits specifying the symbol (e.g., `A` for process A, or `\theta` for &theta;) that should be used as subscript instead of the generic subscript.
 
+Minor modifications:
+* Links that close a feedback loop in a process diagram are no longer displayed as dash-dotted arrows.
+
 Bug fixes:
+* Script no longer breaks when renaming a dataset modifier in the *Dataset manager*.
+* When loading a model saved with some earlier version of Linny-R, the *Diagnose infeasible/unbounded problems* option is now checked by default.
+* The *Chart manager* no longer rounds the y-values displayed for time step t in the lower right corner, so fractions < 1 are now shown.
+* The *Format chart variable* dialog no longer permits line widths &le; 0.
+* Processes that have a *first commit* data link ("investment options") are now also visualized as "committed" (long-dash rim instead of dotted rim) when their initial level is specified as non-zero.
+
 
 ### How to upgrade the software on your computer ##
 The official release via **Node.js** is planned for late April 2024, but you can add the new features to your current installation (version 1.9.3) by copying the following files from the `linny-r/code/static` directory here on Github to the corresponding directories in the `node_modules/linny-r/static` directory on your computer:
