@@ -16,6 +16,9 @@ New feature still "work in progress":
 * When connected to internet, the horizontal toolbar features a TeX button that will toggle the viewer for mathematical formulas. The idea is that (in due time for *all* entities in the model) this window will show all equations that Linny-R generates for the entity being viewed (in the same way the *Documentation* dialog does this for comments associated with entities). The formulas are generated as LaTeX code that can be copied to the clipboard. They are rendered to mathematical formulas by KaTeX (a library that is dynamically loaded, hence the need for a live internet connection). 
 * By default, decision variables and parameters such as bounds on processes and products are differentiated by generic subscripts (*p* for processes, *q* for products, *a* for actors, etc.). When the *Mathematical formulas* dialog is visible, the entity properties dialogs feature a light purple-shaded input field in the lower right corner that permits specifying the symbol (e.g., `A` for process A, or `\theta` for &theta;) that should be used as subscript instead of the generic subscript.
 
+potential downward compatibility issues:
+* The function of bound line selectors has changed radically. Models that specified selectors for bound lines to ensure that these lines would be "active" only in certain runs will have to be revised: instead of using multiple bound lines each having specific selector(s), a single bound line should be defined with each line defined by point coordinate data, and selectors defining the specific data line index. 
+
 Minor modifications:
 * Links that close a feedback loop in a process diagram are no longer displayed as dash-dotted arrows.
 * Two-sided bound constraints *lb* <= X <= *ub* are now also used in CPLEX format files.
