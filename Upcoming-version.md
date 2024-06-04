@@ -10,13 +10,15 @@ Major feature enhancements:
   * Moving the cursor over a power grid process, more detailed process properties are displayed on the status line. When the *Shift* key is pressed and the *Documentation* dialog is visible, the power flows through the cycles of which the process is part are shown as a table. This permits checking whether Kirchhoff's Voltage Law is indeed observed.
   * When a model with power grids is solved, the *Monitor* dialog will display the cycle basis (block 1 only), and also the average losses per grid (for each block).
 * **Dynamic composite constraints**
-  * (more will follow soon)
+  * Until now, composite constraints were defined by drawing one or more bound lines using the constraint editor dialog. This is still the way to go, but now you can define the bound line point coordinates also dynamically. Select a bound line in the chart and then click on the *Add/modify bound line data* button (or double-click or Alt-click the bound line) and a new dialog appears that permits you to define bound line point coordinates in several ways:
+    1. *Read data from an URL or a file:* The data should be separate lines (one per bound line) of semicolon-separated point coordinates (normalized, so values between 0 and 1). Per line, bound line data will be validated (and corrected if needed without warning). The (corrected) point coordinates will then appear as numbered items in a table.
+    2. *Enter/edit data directly:* When you click on the _Edit_ button, you can enter point coordinate data lines directly, which will then be validated in the same way remote data is validated.
 
 New feature still "work in progress":
 * When connected to internet, the horizontal toolbar features a TeX button that will toggle the viewer for mathematical formulas. The idea is that (in due time for *all* entities in the model) this window will show all equations that Linny-R generates for the entity being viewed (in the same way the *Documentation* dialog does this for comments associated with entities). The formulas are generated as LaTeX code that can be copied to the clipboard. They are rendered to mathematical formulas by KaTeX (a library that is dynamically loaded, hence the need for a live internet connection). 
 * By default, decision variables and parameters such as bounds on processes and products are differentiated by generic subscripts (*p* for processes, *q* for products, *a* for actors, etc.). When the *Mathematical formulas* dialog is visible, the entity properties dialogs feature a light purple-shaded input field in the lower right corner that permits specifying the symbol (e.g., `A` for process A, or `\theta` for &theta;) that should be used as subscript instead of the generic subscript.
 
-potential downward compatibility issues:
+**WARNING:** Potential downward compatibility issues:
 * The function of bound line selectors has changed radically. Models that specified selectors for bound lines to ensure that these lines would be "active" only in certain runs will have to be revised: instead of using multiple bound lines each having specific selector(s), a single bound line should be defined with each line defined by point coordinate data, and selectors defining the specific data line index. 
 
 Minor modifications:
